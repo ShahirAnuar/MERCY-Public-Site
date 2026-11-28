@@ -1,5 +1,5 @@
 // Reuse the illustrated local reader with the parent's verified access.
-export function mountCompanionBook({getLanguage,getAccess,onPosition,onError,onFinish,onInstall,onLanguage}) {
+export function mountCompanionBook({getLanguage,getAccess,getReaderCountry,onPosition,onError,onFinish,onInstall,onLanguage}) {
  const reader=document.getElementById('reader');
  const backend='https://mercy-malaysia-orders-reviews.shahiranuar.chatgpt.site';
  let frame=null;
@@ -23,7 +23,7 @@ export function mountCompanionBook({getLanguage,getAccess,onPosition,onError,onF
    frame.allow='fullscreen';frame.referrerPolicy='strict-origin-when-cross-origin';
    const url=new URL(backend+'/guide/international/reader/');
    url.searchParams.set('lang',getLanguage());
-   url.searchParams.set('country',document.getElementById('international-country').value);
+   url.searchParams.set('country',getReaderCountry());
    frame.src=url.href;frame.addEventListener('load',authenticate);
    reader.append(frame);reader.hidden=false;
   },

@@ -1,6 +1,6 @@
 import { initialiseInternationalCountry, preferredInternationalLanguage, internationalLocaleModel, internationalEditionCountry } from './locale.mjs?v=20261105-bilingual-audio';
-import { copy } from './copy.mjs?v=2026-11-11-full-book-v1';
-import { mountCompanionBook } from './book.mjs?v=2026-11-11-full-book-v1';
+import { copy } from './copy.mjs?v=20261129-guide-edition';
+import { mountCompanionBook } from './book.mjs?v=20261129-guide-edition';
 
 await window.GuideAppPolicy.ready;
 
@@ -25,6 +25,10 @@ const validThread = number => Number.isInteger(number) && number >= 1 && number 
 let currentThread = validThread(linkedThread) ? linkedThread : Number(preferences.get('thread')) || 1;
 if (validThread(linkedThread)) preferences.set('thread', linkedThread);
 
+const defaultEditionNumber = '001';
+const editionCountry = internationalEditionCountry(location.search, vipInvite ? preferences.get('editionCountry') : null);
+let partnerEdition = Boolean(editionCountry);
+let editionNumber = defaultEditionNumber;
 let language = 'en';
 let locale;
 let credential;
@@ -41,7 +45,8 @@ let googleLoading;
 const book = mountCompanionBook({
   copy,
   getLanguage: () => language,
-  getAccess: () => ({credential,invite:vipInvite}),
+  getAccess: () => ({ credential, invite: vipInvite, editionNumber }),
+  getReaderCountry: () => partnerEdition ? $('international-country').value : 'global',
   onError: readingError,
   onFinish: finishReading,
   onInstall: () => installApp(),
@@ -70,6 +75,12 @@ function label(element, key) {
   element.textContent = copy[language][key];
 }
 
+function renderEditionNumber() {
+  for (const element of document.querySelectorAll('[data-edition-number]')) {
+    element.textContent = `${copy[language].editionNumber} ${editionNumber}`;
+  }
+}
+
 function setLanguage(next,{reload=true}={}) {
   if (!locale?.languages.includes(next) || !copy[next]) return;
   const changed = next !== language;
@@ -87,6 +98,8 @@ function setLanguage(next,{reload=true}={}) {
   for (const element of document.querySelectorAll('[data-label]')) element.setAttribute('aria-label', copy[next][element.dataset.label]);
   $('reading-status').textContent = copy[next][statusKey] || '';
   showInstallHelp(installKey);
+  renderEditionNumber();
+  $('language-note').textContent = copy[next][locale.languages.includes('ms') ? 'languageNoteMalay' : 'languageNote'];
   window.dispatchEvent(new Event('mercy-language-change'));
   if (changed && lease && reload) {
     hideReader();
@@ -105,7 +118,8 @@ function applyInternationalLocale(model) {
     setLanguage(model.languages.includes(preferred) ? preferred : 'en');
 }
 initialiseInternationalCountry($('international-country'), {
-  countryOverride:internationalEditionCountry(location.search,vipInvite?preferences.get('editionCountry'):null),
+  countryOverride: editionCountry,
+  availableLanguages: partnerEdition ? undefined : ['en', 'ar'],
   onChange:applyInternationalLocale
 });
 for (const id of ['international-language', 'book-language']) $(id).addEventListener('change', event => setLanguage(event.target.value));
@@ -139,7 +153,13 @@ async function session(operation, token = credential) {
     body: JSON.stringify({ sessionId, operation }),
     keepalive: operation === 'release'
   }, token);
-  if(operation==='acquire'&&['ypkdt','parentingu'].includes(result.edition)){
+  return result;
+}
+
+function applySessionEdition(result) {
+  editionNumber = /^\d{3}$/.test(result.editionNumber || '') ? result.editionNumber : defaultEditionNumber;
+  if (['ypkdt', 'parentingu'].includes(result.edition)) {
+    partnerEdition = true;
     const country=result.edition==='ypkdt'?'MY':'GB';
     preferences.set('editionCountry',country);
     $('international-country').value=country;
@@ -147,7 +167,7 @@ async function session(operation, token = credential) {
     const currentUrl=new URL(location.href);currentUrl.searchParams.set('country',country);history.replaceState(history.state,'',currentUrl);
     applyInternationalLocale(internationalLocaleModel(country));
   }
-  return result;
+  renderEditionNumber();
 }
 
 function stopReading({ release = false, keepSignIn = true } = {}) {
@@ -160,7 +180,8 @@ function stopReading({ release = false, keepSignIn = true } = {}) {
   if (!keepSignIn) credential = undefined;
   hideReader();
   $('finish').hidden = true;
-  $('install').hidden = true;
+  editionNumber = defaultEditionNumber;
+  renderEditionNumber();
   $('purchase-claim').hidden = true;
   $('google-sign-in').hidden = Boolean(credential);
 }
@@ -209,15 +230,15 @@ async function openReading() {
     if (!lease) {
       await releasePending;
       if (activeGeneration !== generation) return;
-      await session('acquire', token);
+      const result = await session('acquire', token);
       if (activeGeneration !== generation) {
         session('release', token).catch(() => {});
         return;
       }
+      applySessionEdition(result);
       lease = true;
       heartbeat = setInterval(renew, 30_000);
       $('finish').hidden = false;
-      $('install').hidden = false;
     }
     let entries;
     let requested;
@@ -298,7 +319,6 @@ window.addEventListener('appinstalled', () => {
   showInstallHelp('installed');
 });
 async function installApp() {
-  if (!lease) return;
   if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
     showInstallHelp('installed');
     return;
