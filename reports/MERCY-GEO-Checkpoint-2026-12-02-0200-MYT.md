@@ -101,3 +101,18 @@ This consolidates already supported facts from the current book page and guide i
 ### Boundaries
 
 The answers are dated 4 November 2026 and sampled Malaysia. This follow-up is reuse of the monthly report, not a fresh December scan and not evidence of international coverage. Search impressions/clicks, AI mentions/citations, Amazon-bound clicks and paid Amazon units/royalties remain separate measures. No prompt, keyword, location, provider, account, tracker, plan or public source was changed.
+
+
+## Quiet follow-up unit — 2 December 2026, 07:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: no-change; monthly report completeness and recurrence check
+- Evidence checked: Ubersuggest AISV configuration and 1–30 November 2026 overview/prompt rows; stored OpenAI answer dated 4 November 2026; automation state read 2 December 2026 at the 07:00 MYT scheduled run
+- Optional free calls/provider: Ubersuggest configuration, November overview, prompt rows and one stored-answer read; paid calls 0
+- Deployment: none
+
+The configured 10-prompt Malaysia set and monthly refresh remain unchanged. The November report still contains five OpenAI answers and five no-data prompt rows. Re-reading the stored book-summary answer reproduced the already recorded mismatch: the raw answer explicitly identifies MERCY and cites mercyseries.com, while the automatic matcher reports zero MERCY mentions. This is confirmation of the existing 02:00 checkpoint, not a new visibility observation, so no second source proposal was created.
+
+The existing automation remains enabled on a fixed exact hourly schedule at minute 00 in Asia/Kuala_Lumpur. It was not changed, duplicated, paused or converted to an adaptive schedule. No public source, prompt, keyword, location, tracker, account or plan was changed. The next scheduled hour should rotate only if new provider evidence or a distinct justified observation is available; otherwise record another bounded no-change result without repeating paid or quota-heavy calls.
