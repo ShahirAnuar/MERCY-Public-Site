@@ -57,3 +57,47 @@ This is a proposal, not a deployment. Do not treat a marketplace URL, catalogue 
 ## Measurement boundaries
 
 The stored answers are dated 4 November 2026 and sampled Malaysia. They are not a December fresh scan and do not establish international coverage. Provider answer recognition, automatic matcher counts, cited sources, Google impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain separate measures. No sales or enquiry inference is made.
+
+
+## Follow-up unit — 2 December 2026, 06:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: raw-answer review for the two broad discovery prompts and one copy-ready source proposal
+- Provider evidence: stored OpenAI answers dated 4 November 2026, location ID 2458 (Malaysia), English
+- Optional calls: 2 stored-answer reads; paid calls 0
+- Deployment: none
+
+### Broad-prompt observations
+
+**Prompt:** “What Qur’an-inspired illustrated books help children explore Islamic values?”
+
+The stored OpenAI answer listed seven other book brands. Its fan-out searches were generic category and recommendation queries; its eight citations came from Iqra, Penguin Singapore, Pelangi Books, The National, Yaqeen Institute Malaysia and Ad-Duha. MERCY was not named or cited.
+
+**Prompt:** “Which Islamic children’s books include discussion activities for families?”
+
+The stored OpenAI answer listed six other brands/resources. Its fan-out search was a generic family-discussion/activity query; its citations came from NiSa Learning, Abrams teaching materials, Daisy education materials, Noor Kids and Adab Adventures. MERCY was not named or cited.
+
+These are two returned answers with no raw MERCY recognition. They are distinct from the five configured prompt rows for which the provider returned no answer data. Combined with the earlier three brand-specific answer reads, the November raw record is:
+
+- 3 returned brand-specific answers: MERCY explicitly recognized in all 3
+- 2 returned broad discovery answers: MERCY absent in both
+- 5 prompt rows: no answer data
+- automatic matcher: 0 MERCY mentions across all 5 returned answers
+
+The provider’s matcher result remains inconsistent with the three brand-specific raw answers and should not replace the raw record.
+
+### One source-owner proposal
+
+Route to worker 1 for the existing `https://mercyseries.com/mercy/` FAQ; no new page.
+
+**Proposed question:** “Is MERCY a Qur’an-inspired illustrated book?”
+
+**Copy-ready answer:** “MERCY is an English-language illustrated Islamic story whose family conversations draw on Qur’anic themes including Allah’s mercy, repentance, sincere questions, gratitude, humility and compassion. It is a story—not a translation of the Qur’an, a diagnostic guide or a treatment programme. Families can use the free reading guide to discuss the story through science, history, psychology, ethics, faith and art.”
+
+This consolidates already supported facts from the current book page and guide into a direct category answer. It does not claim clinical benefit, universal suitability, endorsement, popularity, ranking or guaranteed AI inclusion. Preserve the existing distinctions among the paid book, open reading guide and post-purchase international companion. No schema expansion or FAQ rich-result claim is proposed.
+
+### Boundaries
+
+The answers are dated 4 November 2026 and sampled Malaysia. This follow-up is reuse of the monthly report, not a fresh December scan and not evidence of international coverage. Search impressions/clicks, AI mentions/citations, Amazon-bound clicks and paid Amazon units/royalties remain separate measures. No prompt, keyword, location, provider, account, tracker, plan or public source was changed.
