@@ -1,0 +1,59 @@
+# MERCY GEO checkpoint — 2 December 2026, 02:00 MYT
+
+## Campaign ledger
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: monthly AI-answer evidence review and one copy-ready source proposal
+- Evidence acquisition: 2 December 2026, approximately 02:00 MYT
+- Provider calls: Ubersuggest project/config, November overview, prompt rows, and three stored-answer reads; two free SEOcrawl live URL reads
+- Paid calls: 0
+- Deployment: none
+
+## Scope and locale
+
+The configured AISV brand remains MERCY on `mercyseries.com`, with 10 unchanged prompts and monthly refresh. Every prompt uses location ID 2458 (Malaysia). Eight prompts are English and two are Bahasa Melayu. English wording does not establish international sampling.
+
+The tracked SEO project remains at its full 25-keyword allocation and one Malaysia location. No prompt, keyword, location, competitor, tracker, account or plan was changed.
+
+## November 2026 provider result
+
+For 1–30 November 2026, the provider returned five OpenAI answers across the 10 configured prompts. The other five prompt rows contain no answer data; they are no-data rows, not zero-mention observations.
+
+The automatic brand matcher reports:
+
+- returned answers: 5
+- matcher-counted MERCY mentions: 0
+- matcher visibility: 0%
+- providers represented: OpenAI only
+
+This automatic result conflicts with the raw stored answers. The three returned brand-specific answers all explicitly identify MERCY:
+
+1. **Kindle purchase prompt** — recognizes MERCY, Shahir Anuar Shahrani and ASIN B0HGVJ4RTN. It cites Amazon US, UK and Australia plus third-party print retailers. It says current Kindle purchasability was not independently confirmed. It does not cite the owned MERCY book page.
+2. **Book-summary prompt** — explicitly summarizes MERCY, its father–son story and faith, learning-difference, self-worth and compassion themes. Citations include `mercyseries.com`, the current PNC Shahir profile and retailer pages.
+3. **Parent/educator reading-guide prompt** — explicitly identifies the MERCY Reading Guide, 86 discussion threads and six lenses, and cites `mercyseries.com/learn/` plus current PNC sources.
+
+Therefore, raw-answer recognition for the three returned brand-specific prompts is **3/3**, while the automatic matcher reports **0/3** for those same rows. The two returned broad discovery prompts list other books and do not mention MERCY. This checkpoint does not convert the discrepancy into a corrected provider visibility percentage.
+
+## Current owned-source check
+
+A live SEOcrawl read on 2 December 2026 returned HTTP 200 for `https://mercyseries.com/mercy/`. The page is self-canonical, English-language, readable without JavaScript and exposes Book, Person and WebPage structured data. It names the author, summarizes the story, distinguishes storytelling from diagnosis or treatment, provides Kindle ASIN B0HGVJ4RTN and print identifiers, links multiple Amazon marketplaces, distinguishes the free reading guide and the post-purchase international companion, and states that availability must be confirmed with the retailer.
+
+`https://mercyseries.com/llms.txt` also returned HTTP 200. The fetcher did not expose the plain-text body, so this unit establishes reachability only and does not re-verify every statement in that file.
+
+## One source-owner proposal
+
+Route to worker 1, with marketplace/orderability evidence supplied by worker 2:
+
+**Affected URL:** `https://mercyseries.com/mercy/`
+
+**Observed gap:** the stored purchase answer recognized the exact MERCY Kindle identity but did not cite the owned book page and could not independently confirm current Kindle purchasability.
+
+**Copy-ready proposal:** after worker 2 performs a dated marketplace check, add a compact visible line beside the Kindle edition entry: “Verified identity: MERCY by Shahir Anuar Shahrani, English Kindle, ASIN B0HGVJ4RTN. Availability and purchasing eligibility vary by Amazon store; choose your marketplace and confirm the current offer before ordering.” Add only the exact marketplaces and check date supported by current evidence.
+
+This is a proposal, not a deployment. Do not treat a marketplace URL, catalogue page or HTTP 200 response as proof of orderability, territorial rights or delivery. Preserve attributed referral parameters. No source edit should be made without current worker-2 evidence and worker-1 ownership.
+
+## Measurement boundaries
+
+The stored answers are dated 4 November 2026 and sampled Malaysia. They are not a December fresh scan and do not establish international coverage. Provider answer recognition, automatic matcher counts, cited sources, Google impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain separate measures. No sales or enquiry inference is made.
