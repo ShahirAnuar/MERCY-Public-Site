@@ -334,3 +334,19 @@ No new repository commit, source change, provider result, access change or cross
 All five returned November OpenAI answers remain fully reviewed at the monthly Malaysia cadence: three returned brand-specific answers explicitly recognize MERCY, two returned broad discovery answers do not, five configured rows contain no answer data, and the automatic matcher reports zero mentions despite the three branded raw answers. The calendar-date change does not create a new measurement window or justify a fresh scan.
 
 Search impressions/clicks, fresh observed AI citations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No proposal, public-source edit, deployment, prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, schedule, purchase destination or unrelated project was changed.
+
+## Quiet follow-up unit — 3 December 2026, 04:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: no-change; monthly provider and raw-answer reconciliation
+- Evidence acquisition: 3 December 2026, approximately 04:00 MYT; underlying stored answers remain dated **4 November 2026**
+- Optional free calls/provider: Ubersuggest authentication/project/config reads, November overview and prompt rows, one stored OpenAI answer read, plus GitHub history/checkpoint reads; paid calls **0**
+- Deployment: none
+
+The configured report remains monthly, contains the same ten Malaysia prompts and exposes only five OpenAI answers. Five configured rows still contain no answer data; they are no-data rows, not zero-mention observations. No Gemini or Google AI Overview answers are present, and English wording does not establish sampling outside Malaysia.
+
+For the exact prompt **“What is the MERCY book by Shahir Anuar Shahrani about?”**, the automatic matcher still reports zero MERCY mentions. The underlying 4 November OpenAI answer nevertheless begins by naming **MERCY by Shahir Anuar Shahrani**, summarizes the father–son story and its faith, self-worth, compassion, resilience and learning-difference themes, and cites ThriftBooks, the current PNC Shahir profile, Readings, AbeBooks and `mercyseries.com`. This confirms the already-recorded raw-answer/matcher discrepancy; it is not a new December answer and does not justify converting the provider's 0% matcher output into a replacement visibility percentage.
+
+No new source correction is justified. The existing worker-1 purchase-identity proposal remains the owned handoff, the `llms.txt` correction and public readback remain closed, the duplicate reading-guide FAQ remains closed, and the GEO action queue remains otherwise empty. Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No public-source edit, deployment, prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, schedule, purchase destination or unrelated project was changed.
