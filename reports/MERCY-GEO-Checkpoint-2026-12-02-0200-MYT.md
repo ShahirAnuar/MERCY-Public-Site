@@ -185,3 +185,22 @@ Worker 1 should verify the current remote source immediately before editing and 
 ### Boundaries
 
 The provider fetch exposed dated source acquisitions rather than an independent timestamp from the origin server, so those dates are recorded exactly and not re-dated as fresh publication dates. No AI prompt, keyword, location, tracker, account or plan was changed.
+
+
+## Quiet follow-up unit — 2 December 2026, 13:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: current-source reconciliation and bounded public-readback blocker; no new proposal
+- Evidence checked: Library GEO observation dated 11 November 2026; current repository history and remote source acquired 2 December 2026; attempted public `llms.txt` read whose provider content carried acquisition date 5 November 2026
+- Optional free calls/provider: Library checkpoint reads, GitHub history/file reads and one Parallel URL fetch; paid calls 0
+- Deployment: none by worker 3
+
+Current remote HEAD `3e740e2c3b8cd1a33e33a06bba6c024a60153978` implements the 12:00 proposal’s reading-guide correction in `llms.txt`, replacing `/mercy/reading-guide/` with `https://mercyseries.com/learn/?reading-guide=1`. The current remote file also contains the verified hardcover identity, ISBN 9786299274025 and Amazon identifier 6299274026, with a retailer-availability caveat. The repository source therefore no longer contains either inconsistency recorded at 12:00.
+
+A bounded anonymous readback did not establish live deployment: the general web reader could not access the text file, while Parallel returned an older body explicitly acquired on 5 November 2026 despite live fetching being allowed. That older acquisition still contains both stale lines, so it is evidence of provider cache age, not evidence that the current public origin is stale. Public deployment/readback status remains unavailable.
+
+No fresh AI answer was requested because the monthly Malaysia report remains the appropriate measurement cadence and all five returned November answers have already been reviewed. The raw-answer record remains 3/3 recognition for returned brand-specific prompts, 0/2 for returned broad prompts, five no-data rows, and an automatic matcher count of zero that conflicts with the three branded raw answers.
+
+No new source proposal is justified this hour. Worker 1 should perform the supported origin/deployment readback when next due; do not redeploy from worker 3 or infer indexing, AI citation, traffic, orderability or sales from the repository correction. No prompt, keyword, location, tracker, account, plan, referral parameter, rights setting, public policy, schedule or unrelated project was changed.
