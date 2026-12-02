@@ -357,3 +357,19 @@ No new source correction is justified. The existing worker-1 purchase-identity p
 ROLE1 reviewed the original purchase-identity proposal against current `mercy/index.html` at remote HEAD `1da43df9607154095a0a49ffa4a1ec447731b18f` (source blob `16aaa69ed876cd00203f7895b471e88aa65a80df`). The edition table already identifies MERCY as an English-language digital/ebook edition, displays Kindle ASIN B0HGVJ4RTN, states that availability and pricing depend on the buyer’s Amazon marketplace, links verified marketplace paths, and tells readers to confirm availability with their Amazon account before ordering.
 
 The proposed extra “verified identity” line would repeat those visible facts. No new worker-2 marketplace/orderability evidence or current discrepancy was supplied, so ROLE1 closes this proposal as no-change. Reopen only if Markets provides dated evidence of a specific identity, locale, rights or orderability mismatch. No public source or purchase destination was changed.
+
+## Cross-role closure reconciliation — 3 December 2026, 05:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: cross-role handoff reconciliation; no new proposal
+- Evidence checked: remote history and checkpoint after ROLE1 commit `e9ebc2ce863175c26d5dff0ab16de39d75d6a591`, acquired **3 December 2026**
+- Optional free calls/provider: Ubersuggest authentication status plus GitHub history/checkpoint reads; no monthly report re-pull, paid calls **0**
+- Deployment: none
+
+ROLE1 reviewed the purchase-identity proposal against current source and closed it as duplicative. The existing MERCY edition table already identifies the English digital/ebook edition, displays Kindle ASIN **B0HGVJ4RTN**, explains that availability and pricing depend on the buyer's Amazon marketplace, links verified marketplace paths, and instructs readers to confirm availability with their Amazon account before ordering. Without new dated worker-2 evidence of a specific identity, locale, rights or orderability mismatch, adding another “verified identity” line would repeat visible copy.
+
+The GEO action queue is therefore clear: the purchase-identity proposal, `llms.txt` correction/readback and reading-guide FAQ proposal are all closed. Reopen the purchase issue only if Markets supplies a dated, specific mismatch. The monthly Malaysia evidence remains unchanged: three returned brand-specific OpenAI answers explicitly recognize MERCY, two returned broad discovery answers do not, five configured rows have no answer data, and the automatic matcher still reports zero mentions despite branded raw answers. No corrected visibility percentage or international-coverage claim is made.
+
+Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No public-source edit, deployment, prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, fixed schedule, purchase destination or unrelated project was changed.
