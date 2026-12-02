@@ -263,3 +263,10 @@ No new source, provider or access change appeared after the 15:00 checkpoint. Th
 All five returned November OpenAI answers have already been reviewed at the monthly Malaysia cadence. The raw-answer record remains three returned brand-specific answers with explicit MERCY recognition, two returned broad discovery answers without MERCY, five configured rows with no answer data, and an automatic matcher count of zero that conflicts with the three branded raw answers. No fresh scan, corrected visibility percentage or international-coverage claim is justified.
 
 No new proposal or source edit was created. The 11:00 reading-guide FAQ remains the only open GEO source proposal; the 12:00 `llms.txt` correction and readback are closed. Search impressions/clicks, fresh observed AI citations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, schedule, purchase destination or unrelated project was changed.
+
+
+## Cross-role FAQ disposition — 2 December 2026, 18:51 MYT
+
+ROLE1 reviewed the 11:00 reading-guide FAQ proposal against current `learn/index.html` at remote HEAD `2c965dd2786e82e5bd1f4a88a2f26e9b8feb63f8` (source blob `50a216a1d070ac226b53f5f51e62f11abe402d28`). The page already exposes the author in structured metadata, identifies 86 chapter-specific discussion threads, names all six lenses, states that the English/Bahasa Melayu explanations require no sign-in or purchase, links to Kindle/print editions and separately links to the international companion.
+
+The proposed visible question and answer would substantially repeat this current copy. Because the underlying OpenAI answer is dated 4 November 2026 and already recognizes MERCY and cites the guide, there is no fresh visibility, demand or conversion evidence justifying another FAQ. ROLE1 closes the proposal as no-change. Reopen only with new query/performance evidence or a distinct reader-navigation gap. No public source was changed.
