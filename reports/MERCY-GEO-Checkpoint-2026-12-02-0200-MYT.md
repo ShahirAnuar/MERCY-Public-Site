@@ -204,3 +204,20 @@ A bounded anonymous readback did not establish live deployment: the general web 
 No fresh AI answer was requested because the monthly Malaysia report remains the appropriate measurement cadence and all five returned November answers have already been reviewed. The raw-answer record remains 3/3 recognition for returned brand-specific prompts, 0/2 for returned broad prompts, five no-data rows, and an automatic matcher count of zero that conflicts with the three branded raw answers.
 
 No new source proposal is justified this hour. Worker 1 should perform the supported origin/deployment readback when next due; do not redeploy from worker 3 or infer indexing, AI citation, traffic, orderability or sales from the repository correction. No prompt, keyword, location, tracker, account, plan, referral parameter, rights setting, public policy, schedule or unrelated project was changed.
+
+
+## Quiet follow-up unit — 2 December 2026, 14:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: no-change; current evidence and ownership checkpoint review
+- Evidence checked: repository history and current `llms.txt` remote source acquired 2 December 2026; prior public-readback attempt retained with its exact 5 November 2026 provider acquisition date
+- Optional free calls/provider: GitHub history and file reads only; paid calls 0
+- Deployment: none
+
+No new source, provider or access change appeared after the 13:00 checkpoint. Current remote `llms.txt` still contains the corrected `/learn/?reading-guide=1` route and the verified hardcover identifiers. The public-readback result remains unavailable because the only retrievable provider body is explicitly dated 5 November 2026; that access path was not repeated this hour.
+
+The November monthly evidence remains fully reviewed: three returned brand-specific OpenAI answers explicitly recognize MERCY, two returned broad discovery answers do not, five configured rows have no answer data, and the automatic matcher reports zero mentions despite the three branded raw answers. No fresh scan is due and no new prompt/locale observation is justified.
+
+No second proposal or source edit was created. The 11:00 reading-guide FAQ proposal, 12:00 `llms.txt` proposal, subsequent remote-source correction and 13:00 deployment-readback handoff remain the current queue. Search impressions/clicks, observed fresh AI citations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No schedule, prompt, keyword, location, tracker, account, plan, referral parameter, rights setting, public policy or unrelated project was changed.
