@@ -148,3 +148,40 @@ This gives answer engines a compact, author-named source on the owned guide page
 ### Boundaries
 
 This is reuse of a Malaysia-sampled answer dated 4 November 2026, not a fresh December AI scan and not international coverage. The page fetch establishes current visible source wording, not search indexing, AI recommendation, traffic or Amazon sales. No prompt, keyword, location, account, tracker or plan was changed.
+
+
+## Follow-up unit — 2 December 2026, 12:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: `llms.txt` accuracy check and one copy-ready replacement proposal
+- Evidence retrieval: 2 December 2026; `llms.txt` body carried source acquisition date 5 November 2026; current `/mercy/` and `/learn/?reading-guide=1` bodies carried source acquisition date 30 November 2026
+- Optional free calls/provider: two Parallel fetches; paid calls 0
+- Deployment: none
+
+### Material source inconsistency
+
+The retrieved `llms.txt` body still says the hardcover ISBN must be confirmed and a matched public catalogue record is pending. It also points the family/classroom guide to `/mercy/reading-guide/`.
+
+The newer owned pages publish different current facts:
+
+- `/mercy/` identifies the hardcover as MERCY by Shahir Anuar Shahrani, ISBN 9786299274025, Amazon identifier 6299274026, with retailer and availability caveats.
+- The open family/classroom guide is at `/learn/?reading-guide=1` and distinguishes the 86-thread guide from the paid book and post-purchase international companion.
+
+This is an owned-source inconsistency that can cause answer engines to repeat obsolete uncertainty or follow the wrong guide route. It is technical/source readiness evidence, not proof of indexing, citation or recommendation.
+
+### One source-owner proposal
+
+Route to worker 1 for the existing `https://mercyseries.com/llms.txt`; no new page.
+
+**Replace the stale edition and guide lines with:**
+
+- “Hardcover: ISBN 9786299274025; Amazon identifier 6299274026. Matched to MERCY by Shahir Anuar Shahrani. Retailer availability, price and delivery must be confirmed for the buyer’s address.”
+- “Family and classroom reading guide: https://mercyseries.com/learn/?reading-guide=1 — the open 86-thread guide with six lenses; separate from the paid English-language book and the complimentary post-purchase international companion.”
+
+Worker 1 should verify the current remote source immediately before editing and preserve any attributed destination parameters. This proposal does not claim orderability, territorial rights, delivery, indexing, AI inclusion or sales. Worker 3 made no public-source change.
+
+### Boundaries
+
+The provider fetch exposed dated source acquisitions rather than an independent timestamp from the origin server, so those dates are recorded exactly and not re-dated as fresh publication dates. No AI prompt, keyword, location, tracker, account or plan was changed.
