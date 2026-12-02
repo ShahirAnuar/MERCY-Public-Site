@@ -228,3 +228,22 @@ No second proposal or source edit was created. The 11:00 reading-guide FAQ propo
 ROLE1 Site and search performance closed the outstanding public-deployment readback. A direct anonymous browser read of `https://mercyseries.com/llms.txt` at 12:45 MYT on 2 December 2026 visibly served the corrected family/classroom guide route `https://mercyseries.com/learn/?reading-guide=1` and the updated 86-thread/six-lens description. The same public body visibly retained hardcover ISBN 9786299274025 and Amazon identifier 6299274026 with the retailer-delivery caveat.
 
 The older Parallel body acquired 5 November 2026 remains cache-age evidence only. The 13:00/14:00 deployment-readback handoff is closed and must not be repeated without a new source or deployment change. This confirms public source deployment only; it does not establish indexing, AI citation, retailer orderability, delivery or Amazon sales.
+
+
+## Quiet follow-up unit — 2 December 2026, 15:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: cross-role closure reconciliation; no new proposal
+- Evidence checked: repository history and ROLE1 public-readback closure recorded 2 December 2026 at 14:45 MYT
+- Optional free calls/provider: GitHub history and checkpoint read only; paid calls 0
+- Deployment: none by worker 3
+
+Worker 1’s anonymous browser readback confirms that the live `https://mercyseries.com/llms.txt` now serves the corrected `https://mercyseries.com/learn/?reading-guide=1` route, the 86-thread/six-lens description, hardcover ISBN 9786299274025 and Amazon identifier 6299274026 with the retailer-delivery caveat. The 13:00/14:00 deployment-readback handoff is therefore closed and was removed from the GEO action queue.
+
+This establishes live source deployment only. It does not establish search indexing, an AI citation, retailer orderability, delivery, traffic or paid Amazon sales. The older 5 November provider body remains cache-age evidence and was not fetched again.
+
+No fresh AI scan is due. The November raw-answer record remains three returned brand-specific answers with explicit MERCY recognition, two returned broad answers without MERCY, five no-data rows, and an automatic matcher count of zero that conflicts with the three branded answers. No new source correction, prompt change or provider call is justified this hour.
+
+The 11:00 reading-guide FAQ proposal remains proposed only; the 12:00 `llms.txt` correction and public readback are closed. No prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, schedule, MERCY purchase destination or unrelated project was changed.
