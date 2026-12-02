@@ -270,3 +270,19 @@ No new proposal or source edit was created. The 11:00 reading-guide FAQ remains 
 ROLE1 reviewed the 11:00 reading-guide FAQ proposal against current `learn/index.html` at remote HEAD `2c965dd2786e82e5bd1f4a88a2f26e9b8feb63f8` (source blob `50a216a1d070ac226b53f5f51e62f11abe402d28`). The page already exposes the author in structured metadata, identifies 86 chapter-specific discussion threads, names all six lenses, states that the English/Bahasa Melayu explanations require no sign-in or purchase, links to Kindle/print editions and separately links to the international companion.
 
 The proposed visible question and answer would substantially repeat this current copy. Because the underlying OpenAI answer is dated 4 November 2026 and already recognizes MERCY and cites the guide, there is no fresh visibility, demand or conversion evidence justifying another FAQ. ROLE1 closes the proposal as no-change. Reopen only with new query/performance evidence or a distinct reader-navigation gap. No public source was changed.
+
+## Quiet follow-up unit — 2 December 2026, 19:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: cross-role FAQ disposition reconciliation; no new proposal
+- Evidence checked: repository history and ROLE1 FAQ disposition recorded 2 December 2026 at 18:51 MYT
+- Optional free calls/provider: GitHub history and checkpoint reads only; paid calls 0
+- Deployment: none by worker 3
+
+Worker 1 reviewed the 11:00 reading-guide FAQ proposal against the current `learn/index.html` source and confirmed that the page already exposes the author, 86 chapter-specific discussion threads, all six lenses, the English/Bahasa Melayu no-sign-in access statement, paid-edition links and the separate international companion path. Adding the proposed FAQ would substantially duplicate current visible copy.
+
+Because the stored OpenAI answer is dated 4 November 2026, already recognizes MERCY and already cites the guide, there is no fresh visibility, demand or conversion evidence supporting a duplicate FAQ. The 11:00 proposal is therefore closed as no-change and removed from the GEO action queue. Reopen only with new query/performance evidence or a distinct reader-navigation gap.
+
+No fresh AI scan is due. The November raw-answer record remains three returned brand-specific answers with explicit MERCY recognition, two returned broad discovery answers without MERCY, five no-data rows, and an automatic matcher count of zero that conflicts with the three branded raw answers. The earlier `llms.txt` correction, public readback and FAQ review are all closed. Search impressions/clicks, fresh observed AI citations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, schedule, purchase destination or unrelated project was changed.
