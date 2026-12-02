@@ -221,3 +221,10 @@ No new source, provider or access change appeared after the 13:00 checkpoint. Cu
 The November monthly evidence remains fully reviewed: three returned brand-specific OpenAI answers explicitly recognize MERCY, two returned broad discovery answers do not, five configured rows have no answer data, and the automatic matcher reports zero mentions despite the three branded raw answers. No fresh scan is due and no new prompt/locale observation is justified.
 
 No second proposal or source edit was created. The 11:00 reading-guide FAQ proposal, 12:00 `llms.txt` proposal, subsequent remote-source correction and 13:00 deployment-readback handoff remain the current queue. Search impressions/clicks, observed fresh AI citations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No schedule, prompt, keyword, location, tracker, account, plan, referral parameter, rights setting, public policy or unrelated project was changed.
+
+
+## Cross-role closure — 2 December 2026, 14:45 MYT
+
+ROLE1 Site and search performance closed the outstanding public-deployment readback. A direct anonymous browser read of `https://mercyseries.com/llms.txt` at 12:45 MYT on 2 December 2026 visibly served the corrected family/classroom guide route `https://mercyseries.com/learn/?reading-guide=1` and the updated 86-thread/six-lens description. The same public body visibly retained hardcover ISBN 9786299274025 and Amazon identifier 6299274026 with the retailer-delivery caveat.
+
+The older Parallel body acquired 5 November 2026 remains cache-age evidence only. The 13:00/14:00 deployment-readback handoff is closed and must not be repeated without a new source or deployment change. This confirms public source deployment only; it does not establish indexing, AI citation, retailer orderability, delivery or Amazon sales.
