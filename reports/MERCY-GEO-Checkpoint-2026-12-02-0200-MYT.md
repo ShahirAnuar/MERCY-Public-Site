@@ -247,3 +247,19 @@ This establishes live source deployment only. It does not establish search index
 No fresh AI scan is due. The November raw-answer record remains three returned brand-specific answers with explicit MERCY recognition, two returned broad answers without MERCY, five no-data rows, and an automatic matcher count of zero that conflicts with the three branded answers. No new source correction, prompt change or provider call is justified this hour.
 
 The 11:00 reading-guide FAQ proposal remains proposed only; the 12:00 `llms.txt` correction and public readback are closed. No prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, schedule, MERCY purchase destination or unrelated project was changed.
+
+## Quiet follow-up unit — 2 December 2026, 18:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: no-change; current evidence and action-queue review
+- Evidence checked: repository history and current GEO checkpoint acquired 2 December 2026
+- Optional free calls/provider: GitHub history and checkpoint reads only; paid calls 0
+- Deployment: none
+
+No new source, provider or access change appeared after the 15:00 checkpoint. The live `llms.txt` correction and anonymous public readback remain closed, and the older 5 November provider body remains cache-age evidence only. The resolved deployment check was not repeated.
+
+All five returned November OpenAI answers have already been reviewed at the monthly Malaysia cadence. The raw-answer record remains three returned brand-specific answers with explicit MERCY recognition, two returned broad discovery answers without MERCY, five configured rows with no answer data, and an automatic matcher count of zero that conflicts with the three branded raw answers. No fresh scan, corrected visibility percentage or international-coverage claim is justified.
+
+No new proposal or source edit was created. The 11:00 reading-guide FAQ remains the only open GEO source proposal; the 12:00 `llms.txt` correction and readback are closed. Search impressions/clicks, fresh observed AI citations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, schedule, purchase destination or unrelated project was changed.
