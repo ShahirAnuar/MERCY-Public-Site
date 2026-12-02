@@ -116,3 +116,35 @@ The answers are dated 4 November 2026 and sampled Malaysia. This follow-up is re
 The configured 10-prompt Malaysia set and monthly refresh remain unchanged. The November report still contains five OpenAI answers and five no-data prompt rows. Re-reading the stored book-summary answer reproduced the already recorded mismatch: the raw answer explicitly identifies MERCY and cites mercyseries.com, while the automatic matcher reports zero MERCY mentions. This is confirmation of the existing 02:00 checkpoint, not a new visibility observation, so no second source proposal was created.
 
 The existing automation remains enabled on a fixed exact hourly schedule at minute 00 in Asia/Kuala_Lumpur. It was not changed, duplicated, paused or converted to an adaptive schedule. No public source, prompt, keyword, location, tracker, account or plan was changed. The next scheduled hour should rotate only if new provider evidence or a distinct justified observation is available; otherwise record another bounded no-change result without repeating paid or quota-heavy calls.
+
+
+## Follow-up unit — 2 December 2026, 11:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: stored reading-guide answer accuracy/source review and one copy-ready proposal
+- Provider evidence: OpenAI answer dated 4 November 2026; exact prompt “How can parents and educators use the MERCY reading guide by Shahir Anuar Shahrani?”; location ID 2458 (Malaysia), English
+- Source evidence: live fetch acquired 2 December 2026 for `/learn/?reading-guide=1` and `/mercy/`; page excerpts reported source acquisition date 30 November 2026
+- Optional free calls/provider: one Ubersuggest stored-answer read and one Parallel live fetch covering two owned URLs; paid calls 0
+- Deployment: none
+
+### Raw-answer observation
+
+The stored answer explicitly recognizes the MERCY Reading Guide, names Shahir Anuar Shahrani, describes the 86 chapter-specific discussion threads and six lenses, and cites `mercyseries.com/learn/`. The automatic matcher’s zero-MERCY result remains inconsistent with this raw recognition.
+
+Its factual core agrees with the current owned pages: the open guide covers 86 threads across science, history, psychology, ethics, faith and art; it is distinct from the paid English book and the post-purchase international companion. The answer also cites a legacy `/symposium-2026/work-profile/shahir/` PNC URL and inserts unrelated third-party images. Those images are not evidence for MERCY and should not be treated as citations or endorsements. This role cannot remove provider-generated imagery or stale third-party citations.
+
+### One source-owner proposal
+
+Route to worker 1 for the existing `https://mercyseries.com/learn/?reading-guide=1` page; no new page or schema expansion.
+
+**Proposed visible question:** “How can parents and educators use Shahir Anuar Shahrani’s MERCY Reading Guide?”
+
+**Copy-ready answer:** “Choose a chapter, select one of the 86 editorial discussion threads, and explore the story moment through science, history, psychology, ethics, faith and art. The guide’s prompts and explanatory answers are open in English and Bahasa Melayu; no sign-in or purchase is required. It accompanies the paid English-language MERCY book and is separate from the complimentary post-purchase international companion.”
+
+This gives answer engines a compact, author-named source on the owned guide page and preserves the editorial-count caveat and book/guide/app distinctions. It makes no diagnosis, treatment, popularity, ranking, endorsement or outcome claim. No public source was changed by worker 3.
+
+### Boundaries
+
+This is reuse of a Malaysia-sampled answer dated 4 November 2026, not a fresh December AI scan and not international coverage. The page fetch establishes current visible source wording, not search indexing, AI recommendation, traffic or Amazon sales. No prompt, keyword, location, account, tracker or plan was changed.
