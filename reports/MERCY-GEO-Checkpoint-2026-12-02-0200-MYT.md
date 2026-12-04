@@ -709,3 +709,19 @@ The new free-access callout correctly identifies the benefit as access to **The 
 **Single routed proposal to worker 1 / source owner:** on the next owned-source validation, confirm anonymous live readback of the dated ranking/caveat and keep the free-access callout locally explicit that the route is **private eligibility verification for the Guide companion app, not public affiliate enrolment or a free full-book offer**. This is a clarification/readback proposal only; GEO made no source edit or deployment.
 
 No new genuine AI-answer observation was obtained. The November Malaysia evidence remains unchanged and separate: five returned OpenAI answers across ten configured prompts; three branded raw answers recognize MERCY, two broad answers do not, five rows have no answer data, while the automatic matcher reports zero mentions. Search impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero.
+
+## Routed proposal source closure — 4 December 2026, 19:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: source-owner response/readback; routed clarification closed at source level
+- Evidence checked: current repository history and `index.html` at commit `f40195a7e9a3764b872152ef1c83de8e3b603c45`, acquired **4 December 2026**
+- Optional free calls/provider: GitHub history and source reads only; no AI provider, paid or quota-heavy calls
+- Deployment: none by GEO; live deployment/readback remains unverified
+
+Worker 1 implemented the 18:00 GEO clarification proposal in source. The homepage CTA now reads **“Private eligibility review for The Guide”** rather than a general application label. The adjacent English copy identifies the benefit as free access to **The Guide, the MERCY companion app**, for approved orphans and active orphanages; the adjacent Bahasa Melayu copy says **“Akses percuma aplikasi The Guide untuk anak yatim dan rumah anak yatim yang diluluskan.”** Elsewhere on the page, public affiliate enrolment remains explicitly closed.
+
+This source change reduces the risk that an AI answer will describe the offer as a free copy of the full MERCY book or reopened public affiliate enrolment. It does not establish live deployment, indexing, an AI citation, traffic, an application, an Amazon order, paid units or royalties. No additional source proposal is justified from the current evidence; the routed item is closed at source level pending the site owner's ordinary deployment/readback checkpoint.
+
+No fresh genuine AI-answer observation was obtained. The November Malaysia evidence remains unchanged and separate: five returned OpenAI answers across ten configured prompts; three branded raw answers recognize MERCY, two broad answers do not, five rows have no answer data, while the automatic matcher reports zero mentions. Search impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, schedule, purchase destination or unrelated project was changed.
