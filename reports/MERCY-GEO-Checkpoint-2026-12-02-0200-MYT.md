@@ -725,3 +725,20 @@ Worker 1 implemented the 18:00 GEO clarification proposal in source. The homepag
 This source change reduces the risk that an AI answer will describe the offer as a free copy of the full MERCY book or reopened public affiliate enrolment. It does not establish live deployment, indexing, an AI citation, traffic, an application, an Amazon order, paid units or royalties. No additional source proposal is justified from the current evidence; the routed item is closed at source level pending the site owner's ordinary deployment/readback checkpoint.
 
 No fresh genuine AI-answer observation was obtained. The November Malaysia evidence remains unchanged and separate: five returned OpenAI answers across ten configured prompts; three branded raw answers recognize MERCY, two broad answers do not, five rows have no answer data, while the automatic matcher reports zero mentions. Search impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, schedule, purchase destination or unrelated project was changed.
+
+## Quiet follow-up unit — 5 December 2026, 00:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: no-change; source-closure and current-evidence review
+- Evidence checked: remote history and current GEO checkpoint acquired **5 December 2026**
+- Optional free calls/provider: GitHub history and checkpoint reads only; no provider, paid or quota-heavy calls
+- Deployment: none
+
+No new repository commit, owned-source change, provider result, access change or cross-role handoff appeared after the 19:00 MYT source-level closure. The private Guide-eligibility clarification remains closed at source level; live deployment/readback remains unverified, and no additional GEO proposal is justified.
+
+The November monthly Malaysia evidence remains unchanged: five OpenAI answers were returned across ten configured prompts; three brand-specific raw answers explicitly recognize MERCY, two broad discovery answers do not, and five configured rows contain no answer data. The automatic matcher still reports zero mentions despite the three branded raw answers. No fresh scan, corrected visibility percentage, international-coverage claim or reinterpretation of no-data rows is justified.
+
+Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No proposal, public-source edit, deployment, prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, fixed schedule, purchase destination or unrelated project was changed.
+
