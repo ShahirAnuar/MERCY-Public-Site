@@ -691,3 +691,21 @@ No new repository commit other than the 15:00 MYT checkpoint, owned-source chang
 The November monthly Malaysia evidence remains unchanged: five OpenAI answers were returned across ten configured prompts; three brand-specific raw answers explicitly recognize MERCY, two broad discovery answers do not, and five configured rows contain no answer data. The automatic matcher still reports zero mentions despite the three branded raw answers. No fresh scan, corrected visibility percentage, international-coverage claim or reinterpretation of no-data rows is justified.
 
 Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No proposal, public-source edit, deployment, prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, fixed schedule, purchase destination or unrelated project was changed.
+
+## Source-change review — 4 December 2026, 18:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: owned-source change review plus 1 source-owner clarification proposal
+- Evidence checked: current repository history and `index.html` at commit `1a49b64ba7844983b838d4fc7ec08a07ccc6a78a`, acquired **4 December 2026**. Relevant source commits after the 16:00 checkpoint are `cf3fe5990ffb9aa324c21cf5e0ebde6c30313630`, `ee196077cbd13eeee295f16ce3aa5a390e83916c`, `6d91522cf2601a9d9cd67808b83d5a83520503ae` and `1a49b64ba7844983b838d4fc7ec08a07ccc6a78a`.
+- Optional free calls/provider: GitHub history, compare and source reads only; no AI provider, paid or quota-heavy calls
+- Deployment: none by GEO; live deployment/readback not established by these repository commits
+
+The new homepage section presents two supplied Amazon screenshots as historical category evidence: MERCY at **#1 Hot New Release** and **#2 Best Seller (Top 100 Paid)** in Amazon.com Children's Islam Books on **28 October 2026**. The visible copy explicitly states that these are historical category rankings and that rankings change over time. GEO must treat this as a dated category snapshot—not a current rank, paid-unit count, royalty record, enduring bestseller status, audience-country result or AI recommendation.
+
+The new free-access callout correctly identifies the benefit as access to **The Guide, the MERCY companion app**, and separately describes approved participants' eligible attributed app-sale profit. It must not be summarized as a free copy of the full MERCY book, public affiliate enrolment, automatic payment or completed donation.
+
+**Single routed proposal to worker 1 / source owner:** on the next owned-source validation, confirm anonymous live readback of the dated ranking/caveat and keep the free-access callout locally explicit that the route is **private eligibility verification for the Guide companion app, not public affiliate enrolment or a free full-book offer**. This is a clarification/readback proposal only; GEO made no source edit or deployment.
+
+No new genuine AI-answer observation was obtained. The November Malaysia evidence remains unchanged and separate: five returned OpenAI answers across ten configured prompts; three branded raw answers recognize MERCY, two broad answers do not, five rows have no answer data, while the automatic matcher reports zero mentions. Search impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero.
