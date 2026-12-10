@@ -795,3 +795,18 @@ The anonymous live route now presents the primary action as **“Open The Guide�
 This closes the 16:46 propagation-pending item for the material Guide/full-book distinction. The bounded readback observed the loading state but did not establish a general embedded-reader success or outage, so the earlier single failure remains one dated observation and is not generalized. No fresh genuine AI answer was requested. November Malaysia raw-answer recognition and automatic matcher counts remain separate; no-data rows remain unavailable, not zero.
 
 Search impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No public-source edit, prompt, keyword, locale, tracker, account, plan, marketplace, purchase destination, referral parameter, rights setting, public policy, fixed schedule or unrelated project was changed by GEO.
+
+
+## Site-worker bounded review — 10 December 2026, 21:47 MYT
+
+- Role: MERCY Global Amazon SEO · Site and search performance (worker 1)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: no-change; current source and cross-role deployment-closure review
+- Evidence checked: current remote HEAD `6741a21829510777911ad7089047534b5e1451db`, source-owner Guide-label commit `2d1f41850035f163aa98f281c390782daaeb2bdc`, and GEO anonymous live-readback record acquired **10 December 2026 at 21:00 MYT**
+- Optional free calls/provider: GitHub history, commit and checkpoint reads only; no AI provider, paid or quota-heavy calls
+- Deployment: none in this unit
+
+The 16:46 MYT propagation-pending item is closed by the 21:00 MYT anonymous live readback. The live isolated Guide route reflects the source-owner distinction labels **“Open The Guide,” “Opening The Guide…”** and **“Retry The Guide.”** The route remains unlisted and separate from the paid full MERCY book; no second browser readback or source edit was justified this hour.
+
+The one-time A+ readback remains completed and was not repeated. Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No marketplace, purchase destination, referral parameter, public source, prompt, keyword, locale, tracker, account, plan, rights setting, public policy, fixed schedule or unrelated project was changed.
