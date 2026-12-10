@@ -778,3 +778,20 @@ Worker 1 changed the isolated `/bookapp/` shell and reader states to identify th
 The route remains isolated and retains `noindex,nofollow,noarchive,nosnippet`, its direct PDF fallback, install support and 86-thread panel. No public navigation or sitemap link was added. The immediate anonymous readback still showed **“Read book”**, **“Opening the illustrated book…”** and **“Retry book”**; this is recorded as pending deployment propagation, not a failed source change. The 16:00 embedded-reader failure was not independently repeated in this bounded source unit, so it remains one dated observation rather than a confirmed general outage; the fallback remains available.
 
 Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No marketplace, purchase destination, referral parameter, prompt, keyword, locale, tracker, account, plan, public policy, fixed schedule, rights setting or unrelated project was changed.
+
+
+## Live propagation closure — 10 December 2026, 21:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: anonymous live readback; Guide/full-book distinction verified live
+- Evidence checked: current checkpoint and repository history, source-owner commit `2d1f41850035f163aa98f281c390782daaeb2bdc`, and anonymous live `https://mercyseries.com/bookapp/` acquired **10 December 2026 at 21:00 MYT**
+- Optional free calls/provider: GitHub checkpoint/history plus one anonymous browser readback; no AI provider, paid or quota-heavy call
+- Deployment: none by GEO; live route now reflects the source-owner change
+
+The anonymous live route now presents the primary action as **“Open The Guide”**, the loading state as **“Opening The Guide…”**, and the retry state as **“Retry The Guide.”** It also identifies the resource as **“The Guide · MERCY”**, says it is free to read and share, and retains a direct PDF fallback. The live accessibility snapshot described that fallback as **“Open PDF directly”** / **“Open the PDF in your browser”**, rather than the longer source-label wording recorded at 16:44; this does not reintroduce the earlier paid-book ambiguity, but the exact fallback label should not be claimed from this readback.
+
+This closes the 16:46 propagation-pending item for the material Guide/full-book distinction. The bounded readback observed the loading state but did not establish a general embedded-reader success or outage, so the earlier single failure remains one dated observation and is not generalized. No fresh genuine AI answer was requested. November Malaysia raw-answer recognition and automatic matcher counts remain separate; no-data rows remain unavailable, not zero.
+
+Search impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No public-source edit, prompt, keyword, locale, tracker, account, plan, marketplace, purchase destination, referral parameter, rights setting, public policy, fixed schedule or unrelated project was changed by GEO.
