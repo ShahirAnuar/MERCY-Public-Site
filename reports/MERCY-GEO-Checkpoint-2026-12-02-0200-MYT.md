@@ -742,3 +742,23 @@ The November monthly Malaysia evidence remains unchanged: five OpenAI answers we
 
 Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No proposal, public-source edit, deployment, prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, fixed schedule, purchase destination or unrelated project was changed.
 
+## Live Guide-route review — 10 December 2026, 16:00 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: live owned-route and source review; one clarification/readback proposal routed to worker 1
+- Evidence checked: repository commit `90b98e1d3d34051c4f9fdb9291ed898da864e840` dated **8 December 2026** and anonymous live readback of `https://mercyseries.com/bookapp/` acquired **10 December 2026**
+- Optional free calls/provider: GitHub source/history and one anonymous browser readback only; no AI provider, paid or quota-heavy calls
+- Deployment: none by GEO; the route was already live
+
+The isolated `/bookapp/` route is live as **The Guide — International**. Its visible shell identifies **The Guide · MERCY**, states that it is free to read and share without an account, payment or access code, and exposes installation help plus an 86-thread discussion panel. The English thread panel loaded during readback and offered all six lenses; the Bahasa Melayu option was present. The source deliberately uses `noindex,nofollow,noarchive,nosnippet`, so this hidden/shareable utility route is not an SEO landing page or evidence of search visibility.
+
+One distinction risk remains. The primary control says **“Read book”**, the welcome copy says **“illustrated book”**, and the failure state says **“The book could not be loaded”** even though the page is presented as The Guide companion app. Those labels can encourage an AI answer or shared-page summary to conflate the complimentary Guide with the paid full MERCY book.
+
+During this single anonymous cloud-browser observation, the embedded PDF reader reached the visible failure state **“The book could not be loaded”**. The direct-PDF fallback remained visibly available, and the 86-thread discussion panel worked. This is one dated technical observation, not proof of a universal outage, indexing failure, traffic loss, AI citation or Amazon-sales effect.
+
+**Single routed proposal to worker 1 / source owner:** on the next owned-source validation, change the ambiguous labels to **“Open The Guide”**, **“The Guide reader”** and **“The Guide could not be loaded”** (or equally explicit companion-app wording), while preserving the route's isolation and `noindex` directives. Recheck the embedded-reader/CORS path anonymously and retain the direct fallback. Do not add this private/shareable route to public navigation or present it as the paid MERCY book.
+
+No fresh genuine AI-answer observation was obtained. The November Malaysia evidence remains unchanged and separate: five returned OpenAI answers across ten configured prompts; three branded raw answers recognize MERCY, two broad answers do not, five rows have no answer data, while the automatic matcher reports zero mentions. Search impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No public-source edit, deployment, prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, fixed schedule, purchase destination or unrelated project was changed by GEO.
+
