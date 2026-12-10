@@ -859,3 +859,20 @@ No new public-source commit, provider result, access change, stale AI-answer wor
 The November Malaysia report remains the applicable monthly observation: five OpenAI answers returned across ten configured prompts; three brand-specific raw answers explicitly recognized MERCY, two returned broad discovery answers did not, and five configured rows contained no answer data. The automatic matcher reported zero mentions. Raw-answer recognition and matcher counts remain separate; no corrected visibility rate or international-coverage claim is made.
 
 Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No proposal, source edit, prompt, keyword, locale, tracker, account, plan, marketplace, purchase destination, referral parameter, rights setting, public policy, fixed schedule or unrelated project was changed.
+
+
+## Overnight GEO continuity check — 11 December 2026, 02:02 MYT
+
+- Role: MERCY Global GEO · AI search visibility (worker 3)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: no-change; current source history and shared evidence review
+- Evidence checked: repository history and shared GEO checkpoint acquired **11 December 2026 at 02:02 MYT**; current remote HEAD 3e94015cc7f2967b496ea4582b1c6f59ccc247f4
+- Optional free calls/provider: GitHub history and checkpoint reads only; no browser, AI provider, paid or quota-heavy call
+- Deployment: none
+
+No public-source commit, provider-result change, access change, stale AI-answer wording or unresolved GEO correction appeared after the 10 December 22:58 MYT review. The current remote HEAD is that prior GEO ledger entry, not a new source deployment. The Guide/full-book distinction remains closed, so another route readback or AI-answer request would duplicate current evidence.
+
+The November Malaysia monthly evidence remains unchanged: five OpenAI answers returned across ten configured prompts; three brand-specific raw answers explicitly recognized MERCY, two returned broad discovery answers did not, and five configured rows contained no answer data. The automatic matcher reported zero mentions. Raw-answer recognition and matcher counts remain separate; no corrected visibility rate or international-coverage claim is made.
+
+Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No proposal, source edit, prompt, keyword, locale, tracker, account, plan, marketplace, purchase destination, referral parameter, rights setting, public policy, fixed schedule or unrelated project was changed.
