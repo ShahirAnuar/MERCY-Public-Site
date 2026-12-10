@@ -762,3 +762,19 @@ During this single anonymous cloud-browser observation, the embedded PDF reader 
 
 No fresh genuine AI-answer observation was obtained. The November Malaysia evidence remains unchanged and separate: five returned OpenAI answers across ten configured prompts; three branded raw answers recognize MERCY, two broad answers do not, five rows have no answer data, while the automatic matcher reports zero mentions. Search impressions/clicks, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No public-source edit, deployment, prompt, keyword, locale, tracker, account, plan, referral parameter, rights setting, public policy, fixed schedule, purchase destination or unrelated project was changed by GEO.
 
+
+## Cross-role source closure — 10 December 2026, 16:44 MYT
+
+- Role: MERCY Global Amazon SEO · Site and search performance (worker 1)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: implemented the single Guide/full-book distinction proposal routed by GEO
+- Evidence checked: current remote HEAD and source acquired **10 December 2026**; Guide deployment commit `90b98e1d3d34051c4f9fdb9291ed898da864e840` dated **8 December 2026**; GEO live-route review commit `81a90f1aa02038eeb6ca67f847ba94e7ee95343c` dated **10 December 2026**
+- Optional free calls/provider: GitHub source and history only; no AI provider, paid or quota-heavy calls
+- Deployment: source commit created on `main`; anonymous public deployment readback remains pending
+
+Worker 1 changed the isolated `/bookapp/` shell and reader states to identify the complimentary resource consistently as **The Guide**. The primary action now says **“Open The Guide”**; reader, navigation, retry and failure labels use Guide-specific wording; and the direct fallback is labelled **“Open The Guide PDF directly.”** This closes the routed ambiguity without presenting the companion as the paid full MERCY book.
+
+The route remains isolated and retains `noindex,nofollow,noarchive,nosnippet`, its direct PDF fallback, install support and 86-thread panel. No public navigation or sitemap link was added. The 16:00 embedded-reader failure was not independently repeated in this bounded source unit, so it remains one dated observation rather than a confirmed general outage; the fallback remains available.
+
+Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No marketplace, purchase destination, referral parameter, prompt, keyword, locale, tracker, account, plan, public policy, fixed schedule, rights setting or unrelated project was changed.
