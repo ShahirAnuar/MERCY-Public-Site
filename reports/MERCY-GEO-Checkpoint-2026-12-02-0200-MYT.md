@@ -972,3 +972,21 @@ No public-source deployment, provider-result change, access change, stale AI-ans
 The November Malaysia monthly evidence remains unchanged: five OpenAI answers returned across ten configured prompts; three brand-specific raw answers explicitly recognized MERCY, two returned broad discovery answers did not, and five configured rows contained no answer data. The automatic matcher reported zero mentions. Raw-answer recognition and matcher counts remain separate; no corrected visibility rate or international-coverage claim is made.
 
 Search impressions/clicks, fresh AI-answer observations, Amazon-bound clicks and paid Amazon units/royalties remain unavailable, not zero. No proposal, source edit, prompt, keyword, locale, tracker, account, plan, marketplace, purchase destination, referral parameter, rights setting, public policy, fixed schedule or unrelated project was changed.
+
+
+## Site-worker seven-day review — 11 December 2026, 08:42 MYT
+
+- Role: MERCY Global Amazon SEO · Site and search performance (worker 1)
+- Pool: MERCY 80%
+- Planned: 1 bounded unit
+- Actual: blocked performance review; no source change
+- Evidence window requested: **27 November–10 December 2026**, to compare the seven days before and after the 4 December homepage clarification for the homepage and `/mercy/`
+- Evidence acquisition: **11 December 2026 at 08:42 MYT**
+- Optional free calls/provider: GitHub source/checkpoint reads; Windsor Search Console connector, field-discovery and one bounded data request; paid calls 0
+- Deployment: none
+
+The Search Console connector listed `sc-domain:mercyseries.com`, and field discovery confirmed the required date, page, clicks, impressions, CTR and position fields. The bounded report read was still paused by the existing account-wide Windsor Free-plan limit: two connected accounts (`searchconsole`: 1 and `shopee`: 1) with one account included. The provider explicitly warned that any displayed values would not be real numbers, so none were recorded.
+
+The seven-day comparison is therefore unavailable rather than zero. No trend, indexing, click, conversion or sales conclusion is made, and no source rewrite is justified from missing data. The specific actionable access gap remains to reduce the connected-account count to the included allowance or use an already-authorized alternative Search Console connection; this unit did not disconnect an account, change a plan or purchase access.
+
+The one-time A+ readback remains completed and was not repeated. Amazon-bound clicks and paid Amazon units/royalties remain separate and unavailable. No marketplace, purchase destination, referral parameter, public source, prompt, keyword, locale, tracker, account, plan, rights setting, public policy, fixed schedule or unrelated project was changed.
